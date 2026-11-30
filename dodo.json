@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T01:05+03:00",
+ "updatedAt": "2026-12-01T01:22+03:00",
  "unitId": "000d3a240c719a8711e68aba13f96755",
  "stocks": [
   {
@@ -1094,12 +1094,12 @@
   },
   {
    "name": "Пергамент для пиццы без коробки",
-   "quantity": 1038,
+   "quantity": 2038,
    "unit": "Quantity",
    "category": "Packing",
    "avgWeekday": 22,
    "avgWeekend": 33.333,
-   "daysLeft": 38,
+   "daysLeft": 75,
    "confirmed": true
   },
   {
@@ -1674,17 +1674,17 @@
   },
   {
    "name": "Стакан для коктейля 0,2 л",
-   "quantity": 50,
+   "quantity": 435,
    "unit": "Quantity",
    "category": "Packing",
    "avgWeekday": 3,
    "avgWeekend": 6.111,
-   "daysLeft": 11,
+   "daysLeft": 101,
    "confirmed": true
   },
   {
    "name": "Стакан для коктейля 0,3",
-   "quantity": 100,
+   "quantity": 110,
    "unit": "Quantity",
    "category": "Packing",
    "avgWeekday": 16.083,
@@ -1694,7 +1694,7 @@
   },
   {
    "name": "Стакан для коктейля 0,6",
-   "quantity": 120,
+   "quantity": 130,
    "unit": "Quantity",
    "category": "Packing",
    "avgWeekday": 9.417,
@@ -1784,12 +1784,12 @@
   },
   {
    "name": "Термоэтикетка на продукт",
-   "quantity": 7500,
+   "quantity": 8500,
    "unit": "Quantity",
    "category": "Packing",
    "avgWeekday": 741.5,
    "avgWeekend": 1316.333,
-   "daysLeft": 7,
+   "daysLeft": 9,
    "confirmed": true
   },
   {
